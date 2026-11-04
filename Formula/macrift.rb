@@ -1,12 +1,12 @@
 # Source-of-truth template for the macrift Homebrew formula.
 # scripts/release-assets.sh renders this into the tap (emylfy/homebrew-macrift)
-# on release: https://github.com/emylfy/macrift/releases/download/v26.07/macrift-26.07.tar.gz and 5b7844ec26f6a1c7a6298da252c6609003f71db960493d48ab38f951ef6efc03 are substituted with the published asset URL and
+# on release: https://github.com/emylfy/macrift/releases/download/v26.11.1/macrift-26.11.1.tar.gz and 7fe801701f153ba0b25d935a71e951fee0a0db5bf67cd657ea3d61e2be783b71 are substituted with the published asset URL and
 # its sha256. Do not hand-edit Formula/macrift.rb in the tap — edit this instead.
 class Macrift < Formula
   desc "Interactive macOS setup TUI with previewed, reversible changes"
   homepage "https://github.com/emylfy/macrift"
-  url "https://github.com/emylfy/macrift/releases/download/v26.07/macrift-26.07.tar.gz"
-  sha256 "5b7844ec26f6a1c7a6298da252c6609003f71db960493d48ab38f951ef6efc03"
+  url "https://github.com/emylfy/macrift/releases/download/v26.11.1/macrift-26.11.1.tar.gz"
+  sha256 "7fe801701f153ba0b25d935a71e951fee0a0db5bf67cd657ea3d61e2be783b71"
   license "MIT"
 
   # bash 4.3+ is a hard requirement (macrift.sh exits on older); jq backs the
